@@ -1,5 +1,3 @@
-# HQC Single-Frequency Fourier Tail Analysis — Verification Artifact
-
 This repository contains the complete reproducibility and formal-verification artifact accompanying the paper 'On Modeling Gaps in HQC DFR Estimates'.
 
 It is organized into two self-contained components:
