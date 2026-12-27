@@ -1,0 +1,23 @@
+=== HQC-1 Certified Fourier Tail Bounds (n=17669, w=67, wr=76) ===
+Parameters: L=2000, dr=0.020, dp=1.00
+
+--- Part 2: Model 2 Certified Upper Bounds ---
+  Certified P_W = Pr[sum H_c = 5092] in [5.613160776029e-03, 5.613160789859e-03] (rel width=2.464e-09)
+  [Model 2 A=635.70] kappa=0.12610, T=0.99610, S0_lo=2989.7, ratio_P<=1.2999, phase=+0.329 bits -> UB <= 2^-52.1953
+  [Model 2 A=1005.13] kappa=0.19997, T=0.99023, S0_lo=2978.0, ratio_P<=1.3024, phase=+0.522 bits -> UB <= 2^-138.1958
+  [Model 2 A=1421.47] kappa=0.28420, T=0.98042, S0_lo=2958.6, ratio_P<=1.3067, phase=+0.742 bits -> UB <= 2^-282.8076
+  [Model 2 A=1666.82] kappa=0.33451, T=0.97303, S0_lo=2944.0, ratio_P<=1.3099, phase=+0.874 bits -> UB <= 2^-391.9214
+
+--- Part 1: Cyclic Noise Certified Two-Sided Bounds ---
+  [DP w=67, L=2000] eps=0.03350, Higham fac_err=3.687e-08, max_rel=4.937e-05, e_drop=4.934e-17
+  [DP w=76, L=2000] eps=0.03800, Higham fac_err=3.699e-08, max_rel=6.013e-05, e_drop=6.011e-17
+  Single-factor w=67, r=25.80:  [2^-15.0504, 2^-14.6511]  (width=0.3993 bits)
+  Single-factor w=76, r=27.50:  [2^-15.0295, 2^-14.6171]  (width=0.4124 bits)
+
+=== SUMMARY TABLE (HQC-1, n=17669, w=67, wr=76) ===
+  eta        A |      Cyc LB      Cyc UB   width |   Gauss P_G |       M2 UB    M2 Gauss |    Gap LB
+-----------------------------------------------------------------------------------------------------
+   40   635.70 | 2^ -21.147  2^ -19.827   1.320 | 2^ -20.093  | 2^ -52.195  2^ -57.708  |  31.05 bits
+  100  1005.13 | 2^ -36.047  2^ -34.525   1.522 | 2^ -34.153  | 2^-138.196  2^-144.270  | 102.15 bits
+  200  1421.47 | 2^ -53.629  2^ -51.893   1.736 | 2^ -50.332  | 2^-282.808  2^-288.539  | 229.18 bits
+  275  1666.82 | 2^ -64.300  2^ -62.444   1.857 | 2^ -59.958  | 2^-391.921  2^-396.741  | 327.62 bits
